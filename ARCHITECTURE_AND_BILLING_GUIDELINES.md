@@ -34,4 +34,4 @@ Live audit of `smart-placement-new` identified the exact causes:
 2. 🚫 **NEVER create GCP Memorystore for Redis:** Memorystore starts at ~$35/month (~₹3,000 INR) with no free tier. Use Upstash Redis.
 3. 🔒 **Always maintain `--min-instances=0` on Cloud Run:** Cloud Run must scale to zero when requests stop.
 4. 🧹 **Prune Artifact Registry images:** Keep only 1 `latest` tag so total storage stays under 512 MB.
-5. 🔑 **Use Firebase Auth:** Frontend handles Google & Email auth; backend validates Firebase ID token with `firebase-admin` at zero cost.
+5. 🔑 **Use Firebase Auth:
