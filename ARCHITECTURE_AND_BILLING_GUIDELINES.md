@@ -32,4 +32,3 @@ Live audit of `smart-placement-new` identified the exact causes:
 
 1. **NEVER create or start Cloud SQL:** Always use Serverless Redis (Upstash) or free database tiers.
 2.**NEVER create GCP Memorystore for Redis:** Memorystore starts at ~$35/month (~₹3,000 INR) with no free tier. Use Upstash Redis.
-3. 🧹 **Prune Artifact Registry images:** Keep only 1 `latest` tag so total storage stays under 512 MB.
