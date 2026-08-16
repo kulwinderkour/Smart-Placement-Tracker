@@ -1,10 +1,9 @@
 # Architecture & Zero-Cost Billing Guidelines (₹0 / Month Strategy)
-**Project:** Smart Placement Tracker  
-**Target Monthly Bill:** **₹0 / month ($0.00 USD)**
+**Project:** Smart Placement Tracker 
 
 ---
 
-## 1. Core Architecture Decisions
+## 1. Core Architecture Desings
 
 | Component | Selected Service | Tier & Quota | Why Chosen | Cost |
 | :--- | :--- | :--- | :--- | :--- |
@@ -16,9 +15,7 @@
 | **AI Engine** | Gemini API | Friend's API Key | Zero cost billed to project account. | **₹0.00** |
 | **Docker Images** | Artifact Registry | First 0.5 GB/month free | Retain only `latest` tag to stay under 512 MB. | **₹0.00** |
 
----
-
-## 2. Why the Old Account (`amswami9273`) Was Billed Thousands of Rupees
+---s
 
 Live audit of `smart-placement-new` identified the exact causes:
 1. **Google Cloud SQL (`smart-placement-db`)**:
