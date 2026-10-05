@@ -30,8 +30,6 @@ Live audit of `smart-placement-new` identified the exact causes:
 
 ## 3. Strict Rules to Guarantee ₹0 Billing Going Forward
 
-1. 🚫 **NEVER create or start Cloud SQL:** Always use Serverless Redis (Upstash) or free database tiers.
-2. 🚫 **NEVER create GCP Memorystore for Redis:** Memorystore starts at ~$35/month (~₹3,000 INR) with no free tier. Use Upstash Redis.
-3. 🔒 **Always maintain `--min-instances=0` on Cloud Run:** Cloud Run must scale to zero when requests stop.
-4. 🧹 **Prune Artifact Registry images:** Keep only 1 `latest` tag so total storage stays under 512 MB.
-5. 🔑 **Use Firebase Auth:
+1. **NEVER create or start Cloud SQL:** Always use Serverless Redis (Upstash) or free database tiers.
+2.**NEVER create GCP Memorystore for Redis:** Memorystore starts at ~$35/month (~₹3,000 INR) with no free tier. Use Upstash Redis.
+3. 🧹 **Prune Artifact Registry images:** Keep only 1 `latest` tag so total storage stays under 512 MB.
