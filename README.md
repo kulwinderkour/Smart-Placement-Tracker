@@ -37,7 +37,8 @@ flowchart LR
     Collector -->|job processing| AI
 ```
 
-## GETTING STARTED 
+## GETTING STARTED Commands
+
 
 ```bash
 git clone https://github.com/kulwinderkour/Smart-Placement-Tracker.git
