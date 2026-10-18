@@ -37,8 +37,8 @@ flowchart LR
     Collector -->|job processing| AI
 ```
 
-## GETTING STARTED Commands
-
+## GETTING STARTED 
+All commands
 
 ```bash
 git clone https://github.com/kulwinderkour/Smart-Placement-Tracker.git
@@ -78,7 +78,7 @@ The Backend API base path is `/api/v1` (except where noted). Use `Authorization:
 | GET | `/api/v1/applications?status=` | List the current student's applications; optional status filter → `{applications, total}`. |
 | GET | `/api/v1/applications/my` | Legacy alias returning the current student's application list. |
 | PATCH | `/api/v1/applications/{app_id}` | Update application status, notes, resume, cover letter, next-step date, or offer CTC → `ApplicationResponse`. |
-| PATCH | `/api/v1/applications/{app_id}/status` | Admin updates status with `{status}` → `ApplicationResponse`. |
+| PATCH | `/api/v1/applications/{app_id}/status` | Admin updates status with `{status}` → `ApplicationResponse`|
 
 ### Student
 
