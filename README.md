@@ -75,12 +75,12 @@ The Backend API base path is `/api/v1` (except where noted). Use `Authorization:
 | PATCH | `/api/v1/jobs/{job_id}` | Admin updates supplied job fields → `JobResponse`. |
 | DELETE | `/api/v1/jobs/{job_id}` | Admin deactivates the job → 204. |
 | POST | `/api/v1/applications` | Apply with `{job_id}` and optional profile, resume, cover-letter, and agent fields → `ApplicationResponse` (201). |
-| GET | `/api/v1/applications?status=` | List the current student's applications; optional status filter → `{applications, total}`. |
+| GET | `/api/v1/applications?status=` | List the current student's applications; optional status filter → `{applications, total}`.|
 | GET | `/api/v1/applications/my` | Legacy alias returning the current student's application list. |
 | PATCH | `/api/v1/applications/{app_id}` | Update application status, notes, resume, cover letter, next-step date, or offer CTC → `ApplicationResponse`. |
 | PATCH | `/api/v1/applications/{app_id}/status` | Admin updates status with `{status}` → `ApplicationResponse`|
 
-### Student
+### Student API
 
 | Method | Route | Purpose; request → response |
 |---|---|---|
@@ -120,7 +120,8 @@ The Backend API base path is `/api/v1` (except where noted). Use `Authorization:
 | POST | `/api/v1/admin/invite-student` | Invite a student with `{student_id, job_id}` and optional message. |
 
 
-### AI Engine (`http://localhost:8002`)
+### AI Engine 
+(`http://localhost:8002`)
 
 | Method | Route | Purpose; request → response |
 |---|---|---|
