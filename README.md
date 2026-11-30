@@ -37,9 +37,7 @@ flowchart LR
     Collector -->|job processing| AI
 ```
 
-## Getting Started
-
-See [SETUP.md](SETUP.md) and [.env.example](.env.example) for environment and service configuration. Some integrations, including Firebase authentication, AI providers, and cloud file storage, require credentials.
+## GETTING STARTED 
 
 ```bash
 git clone https://github.com/kulwinderkour/Smart-Placement-Tracker.git
